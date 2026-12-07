@@ -9,7 +9,7 @@ profile:
   image: zhixing.jpg
   image_circular: false # crops the image to make it circular
   address: >
-    <p>houzhixing@gdist.cn</p>
+    <p>houzhixing@gdiist.cn</p>
     <p>Building 6, 2515 Huandao North Road</p>
     <p>Hengqin, Guangdong, China</p>
    
